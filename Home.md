@@ -1,5 +1,6 @@
 # carnetMedicalNumerique-V2 wiki!
 
+## Commandes Git
 #### Pour récupérer le projet
 se placer dans un répertoire (créer un nouveau répertoire) de notre machine
 - #### git clone cle
@@ -19,4 +20,8 @@ pour mettre à jour notre repository. Toujours le faire avant l'instruction qui 
 
 - #### git push
 pour mettre nos modif sur le serveur
+
+## Mettre à jour le dossier de traduction
+- sous Qt aller dans le menu Outils -> Externe -> Linguist -> mettre à jour les traductions (lupdate)
+
 
