@@ -23,5 +23,6 @@ pour mettre nos modif sur le serveur
 
 ## Mettre à jour le dossier de traduction
 - sous Qt aller dans le menu Outils -> Externe -> Linguist -> mettre à jour les traductions (lupdate)
+- ouvrir l'invite de commande, se rendre dans le repertoire des sources et taper la commande : lrelease hmc.pro
 
 
