@@ -26,3 +26,6 @@ pour mettre nos modif sur le serveur
 - ouvrir l'invite de commande, se rendre dans le répertoire des sources et taper la commande : lrelease hmc.pro
 (on peut également lancer lrelease en procédant comme sur le premier tiret)
 
+## icones
+- https://icons-for-free.com/
+
