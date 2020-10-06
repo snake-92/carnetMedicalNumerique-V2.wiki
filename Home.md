@@ -29,3 +29,11 @@ pour mettre nos modif sur le serveur
 ## icones
 - https://icons-for-free.com/
 
+## DLL mingw
+- libstdc++-6
+- Qt5Core
+- Qt5Gui
+- Qt5PrintSupport
+- Qt5Widgets
+- Qt5Xml
+
