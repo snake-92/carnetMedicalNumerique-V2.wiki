@@ -29,6 +29,9 @@ pour mettre nos modif sur le serveur
 ## icones
 - https://icons-for-free.com/
 
+## Doxygen
+- install doxygen gui frontend (https://www.doxygen.nl/download.html)
+
 ## DLL mingw
 - libstdc++-6
 - Qt5Core
