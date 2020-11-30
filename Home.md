@@ -45,3 +45,4 @@ pour mettre nos modif sur le serveur
 - se rendre dans le répertoire du compilateur dans l'invite de commande et exécuter le script "qtenv2.bat"
 - ensuite se déplacer dans répertoire de compilation release (chez dans bin) et entrer la commande "windeployqt ."
 tous les fichiers et dll nécessaires seront copiés à coté du .exe
+source : http://www.siloged.fr/cours/QTCreator/DeployeruneapplicationQT.html 
