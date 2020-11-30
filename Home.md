@@ -40,3 +40,8 @@ pour mettre nos modif sur le serveur
 - Qt5Widgets
 - Qt5Xml
 
+## Déploiement
+- compiler en release
+- se rendre dans le répertoire du compilateur dans l'invite de commande et exécuter le script "qtenv2.bat"
+- ensuite se déplacer dans répertoire de compilation release (chez dans bin) et entrer la commande "windeployqt ."
+tous les fichiers et dll nécessaires seront copiés à coté du .exe
